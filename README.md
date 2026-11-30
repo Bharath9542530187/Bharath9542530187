@@ -1,5 +1,5 @@
 
-# ☁️ Bharath Suntramoni | AWS DevOps Engineer
+# ☁️ Bharath Suntramoni | AWS DevOps Engineer.
 
 <h1 align="center">Hi, I'm Bharath Suntramoni 👋</h1>
 <h3 align="center">☁️ Aspiring AWS DevOps Engineer | Cloud Infrastructure | Docker | Kubernetes | CI/CD</h3>
