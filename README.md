@@ -2,7 +2,7 @@
 # ☁️ Bharath Suntramoni | AWS DevOps Engineer
 
 <h1 align="center">Hi, I'm Bharath Suntramoni 👋</h1>
-<h3 align="center">☁️ Aspiring AWS DevOps Engineer | Cloud Infrastructure | Docker | Kubernetes | CI/CD</h3>
+<h3 align="center">☁️ Aspiring AWS DevOps Engineer | Docker | Kubernetes | CI/CD</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/bharath-suntramoni-a6299b282/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
