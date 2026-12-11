@@ -98,7 +98,7 @@
 <p align="center">
   📧 <a href="mailto:bharathsuntramoni09@gmail.com">Email</a> &nbsp;|&nbsp;
   💼 <a href="https://www.linkedin.com/in/bharath-suntramoni-a6299b282/">LinkedIn</a> &nbsp;|&nbsp;
-  🌐 <a href="https://bharath9542530187.github.io/Bharath-portfolio/">Portfolio</a>
+</a>
 </p>
 
 <p align="center">
