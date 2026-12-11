@@ -15,7 +15,7 @@
 ### 👨‍💻 About Me
 
 - ☁️ Focused on **AWS Cloud and DevOps Engineering**
-- 🚀 Interested deployment automation, and CI/CD pipelines.
+- 🚀 Interested in deployment automation, and CI/CD pipelines.
 - 🐳 Working with Docker and containerization technologies.
 - ⚙️ Exploring GitHub Actions for automated build, test, and deployment workflows.
 - ☸️ Developing knowledge of Kubernetes and container orchestration.
