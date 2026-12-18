@@ -16,7 +16,7 @@
 ## 👨‍💻 About Me
 
 - ☁️ Aspiring **AWS DevOps Engineer** with hands-on experience in AWS Cloud and DevOps.
-- 🚀 Interested in cloud infrastructure, CI/CD automation, containerization, and deployment.
+- 🚀 Interested in cloud, CI/CD automation, containerization, and deployment.
 - 🔧 Learning and working with Docker, Kubernetes, Amazon EKS, and Amazon ECR.
 - 🌐 Knowledge of networking, Linux, Git, and GitHub.
 - 📊 Familiar with AWS monitoring, logging, and security services.
